@@ -53,7 +53,7 @@ export LBC_EXTRN_MDL_FILENAME_PATTERN_B=${IC_EXTRN_MDL_FILENAME_PATTERN_B}
 export IC_EXTRN_MDL_BASEDIR="/gpfs/f6/bil-fire10-oar/world-shared/RRFS2_RETRO_DATA/May2024/GFS"
 export LBC_EXTRN_MDL_BASEDIR=${IC_EXTRN_MDL_BASEDIR}
 #
-export ACCOUNT="bil-fire2-oar"
+export ACCOUNT="wrfruc"
 export QUEUE="normal"
 export PARTITION="batch"
 export CLUSTER="c6"
